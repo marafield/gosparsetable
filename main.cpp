@@ -7,12 +7,6 @@ void shift_left() {
     (void)shifted;
 }
 
-void count_down() {
-    int acc = 0;
-    for (int i = 8; i > 0; --i) acc += i;
-    (void)acc;
-}
-
 void is_prime() {
     int n = 97;
     bool prime = (n > 1);
@@ -35,17 +29,14 @@ void vector_max() {
 }
 
 extern "C" int bright_spruce();
-extern "C" void calm_spruce();
-extern "C" void amber_marble();
-extern "C" void silver_signal();
+extern "C" void sable_crescent();
+extern "C" void cobalt_maple();
 
 int main() {
     shift_left();
-    count_down();
     is_prime();
     vector_max();
-    calm_spruce();
-    amber_marble();
-    silver_signal();
+    sable_crescent();
+    cobalt_maple();
     return bright_spruce();
 }
