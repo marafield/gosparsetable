@@ -1,21 +1,6 @@
 #include <string>
 #include <vector>
 
-void shift_left() {
-    unsigned int n = 7u;
-    unsigned int shifted = n << 4;
-    (void)shifted;
-}
-
-void is_prime() {
-    int n = 97;
-    bool prime = (n > 1);
-    for (int d = 2; d * d <= n; ++d) {
-        if (n % d == 0) { prime = false; break; }
-    }
-    (void)prime;
-}
-
 void vector_max() {
     std::vector<int> values;
     values.push_back(11);
@@ -29,14 +14,12 @@ void vector_max() {
 }
 
 extern "C" int bright_spruce();
-extern "C" void sable_crescent();
-extern "C" void cobalt_maple();
+extern "C" void eager_ember();
+extern "C" void ivory_thicket();
 
 int main() {
-    shift_left();
-    is_prime();
     vector_max();
-    sable_crescent();
-    cobalt_maple();
+    eager_ember();
+    ivory_thicket();
     return bright_spruce();
 }
